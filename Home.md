@@ -9,6 +9,9 @@ Clone my repository locally:
 Please access these links for quick help:
 1. [Git handbook](https://education.github.com/git-cheat-sheet-education.pdf)
 
-Start writing code by opening the folder you clone on local repository in atom Editor.
+Dev steps:
+1. Once cloned the local repository will be in a folder.
+2. Open this folder with atom editor
+3. It will automatically grab the git folder and you can use the git panel in atom editor to make commits and push to my branch
 
 
