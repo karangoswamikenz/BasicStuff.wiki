@@ -13,5 +13,7 @@ Dev steps:
 1. Once cloned the local repository will be in a folder.
 2. Open this folder with atom editor
 3. It will automatically grab the git folder and you can use the git panel in atom editor to make commits and push to my branch
+4. Make sure your remote is set up correctly.
+5. make sure you can build and test correctly before checking in code.
 
 
