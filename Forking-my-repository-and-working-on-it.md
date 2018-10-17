@@ -1,0 +1,1 @@
+Please follow this guide [here](https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/)
