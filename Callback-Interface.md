@@ -10,3 +10,6 @@ We are going to build an application API and a framework for it. The purpose of 
 * The encryption callback is part of each application and will encrypt the message for us.
 
 We will write multiple application callback functions with different encryption logic to show the callback implementation.
+
+### Sources:
+* [Designing callbacks in c/c++](https://thispointer.com/designing-callbacks-in-c-part-1-function-pointers/)
