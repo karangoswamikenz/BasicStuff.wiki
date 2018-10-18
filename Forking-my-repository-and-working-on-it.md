@@ -2,7 +2,9 @@
 
 ### **WIKI UNDER CONSTRUCTION USE WITH CAUTION FOLLOW THE GUIDE IN LINK ABOVE FOR ANY DOUBTS**
 **1.** Create a github.com account.
+
 **2.** From your github account search for my repository: karangoswamikenz/BasicStuff
+
 **3.** Once you go here: press the fork button as below:
 
 ![fork button](https://i.imgur.com/U0qyFss.jpg)
