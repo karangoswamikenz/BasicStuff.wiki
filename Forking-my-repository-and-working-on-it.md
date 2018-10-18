@@ -16,6 +16,7 @@ where `karangoswamiintel` is replaced by your username.
 **5.** Now go to your local system git bash terminal and clone your repository to your local repo: for example:
 
 * `$ git clone git@github.com:karangoswamiintel/BasicStuff.git`
+* If you get a permission denied issue: go to this [wiki]
 
 **6.** This will create your local repository in your folder BasicStuff on your local computer.
 
@@ -40,10 +41,9 @@ where `karangoswamiintel` is replaced by your username.
 
 * `$ git checkout master`
 * `$ git pull upstream master && git push origin master`
-* Do some work and commit your changes to local repo
+* Do some work and commit your changes to local repo:
 * `$ git push origin master # push your changes up to your remote repo`
-
-Firstly we ensure we’re on the master branch. Then the git pull command will sync our local copy with the remote upstream project which is my project and the git push syncs local repo to your remote forked GitHub project.
+* Firstly we ensure we’re on the master branch. Then the git pull command will sync our local copy with the remote upstream project which is my project and the git push syncs local repo to your remote forked GitHub project.
 Commit your changes and push the changes up to your local repo.
 
 **11.** Create a pull request to make me pull changes from your github remote repository to my repository after reviewing the code. 
@@ -52,8 +52,8 @@ Commit your changes and push the changes up to your local repo.
 * Here you will see your commits that are different from my remote upstream repository. 
 * It will also show you merge conflicts if any or if your forked repository is outdated from mine. (in case new commits happened on my remote repository)
 * Click on `create pull request` and it will show you details for the request. You can also add comments here:
-
 ![pullrequestimage](https://i.imgur.com/JRpIb9V.png)
+
 * Now click the `Create pull request` button and it will appear on my repository for code review.
 
 **12.** After code review is done, it gets merged to my repository and you can see your commits to the project.
