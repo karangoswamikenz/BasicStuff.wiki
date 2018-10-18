@@ -5,7 +5,7 @@
 
 **2.** From your github account search for my repository: [karangoswamikenz/BasicStuff](https://github.com/karangoswamikenz/BasicStuff)
 
-**3.** Once you go here: press the fork button as below:
+**3.** Press the fork button as below:
 
 ![fork button](https://i.imgur.com/U0qyFss.jpg)
 
