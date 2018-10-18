@@ -10,8 +10,7 @@
 **4.** You will see the repository forked like this in your account, in your repositories:
 
 ![forkedtree](https://i.imgur.com/lV2cZXh.png)
-
-where `karangoswamiintel` is replaced by your username.
+* where `karangoswamiintel` is replaced by your username.
 
 **5.** Now go to your local system git bash terminal and clone your repository to your local repo: for example:
 
@@ -63,8 +62,4 @@ Commit your changes and push the changes up to your local repo.
 
 ### **WIKI UNDER CONSTRUCTION ENDS. DRIVE NORMALLY!**
 
-* If you get a permission denied issue: You need to add your ssh public key to your github account so your computer can be  authenticated to be able to access the code from your github account.
 
-* How to do this? 
-* First [create an ssh key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
-* Then [add the SSH key to your github account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
