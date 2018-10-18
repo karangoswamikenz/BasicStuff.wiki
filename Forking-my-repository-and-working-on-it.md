@@ -17,7 +17,7 @@
 **5.** Now go to your local system git bash terminal and clone your repository to your local repo: for example:
 
 * `$ git clone git@github.com:karangoswamiintel/BasicStuff.git`
-* If you get a permission denied issue: go to this [wiki]
+* If you get a permission denied issue: go to this [wiki](https://github.com/karangoswamikenz/BasicStuff/wiki/Permission-Denied-Issue-resolve)
 
 **6.** This will create your local repository in your folder BasicStuff on your local computer.
 
